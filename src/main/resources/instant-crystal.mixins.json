@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "de.instantcrystal.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"EndCrystalItemMixin",
+		"EndCrystalMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

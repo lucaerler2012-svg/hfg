@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "instant-crystal",
+  "version": "${version}",
+  "name": "Instant Crystal",
+  "description": "Platzierte End-Kristalle werden automatisch angeschlagen, mit Warteschlange und festem Abstand, damit nichts laggt. Rein clientseitig.",
+  "authors": ["du"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["instant-crystal.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
